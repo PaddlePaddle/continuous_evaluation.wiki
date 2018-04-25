@@ -6,7 +6,7 @@ There is also a [web monitor](http://ec2-18-219-250-190.us-east-2.compute.amazon
 Start the [official docker](https://hub.docker.com/r/jetbrains/teamcity-server/) task, load from a backup project configuration.
 
 # how to start the agent
-Start a paddle gpu docker image
+Start a paddle gpu docker image (the current working image on AWS is https://hub.docker.com/r/chunweiyan/dev9/)
 
 install dependencies
 
