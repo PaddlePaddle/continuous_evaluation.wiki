@@ -10,8 +10,7 @@ Currently, 12 models are integrated into the CE model. Some kpi indicators are m
 sender:paddlece@gmail.com
 subject:[TeamCity, FAILED] Build Paddle :: Continuous Evaluation #XXX
 receiver:paddle-dev@baidu.com
-![mail](images)
-
+[[images/mail.png]]
  
  
  
