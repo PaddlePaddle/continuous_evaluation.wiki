@@ -38,7 +38,7 @@ CE框架代码
 https://github.com/PaddlePaddle/continuous_evaluation  
 
 CE模型代码：
-https://github.com/Superjomn/paddle-ce-latest-kpis
+https://github.com/PaddlePaddle/paddle-ce-latest-kpis
 
 CE web: http://18.222.34.7/
  [[ce.png]]
