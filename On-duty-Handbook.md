@@ -11,6 +11,7 @@ sender:paddlece@gmail.com
 subject:[TeamCity, FAILED] Build Paddle :: Continuous Evaluation #XXX
 receiver:paddle-dev@baidu.com
 [[images/mail.png]]
+![](mail.png)
  
  
  
