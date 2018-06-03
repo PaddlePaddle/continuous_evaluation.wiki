@@ -2,7 +2,7 @@
   调用一休发消息接口发消息。
 
 ###  接入步骤
- - 将yixiu_robot_04（也可使用其他一休账号）加入Hi群中（不支持讨论组）
+ - 将yixiu_robot_09（也可使用其他一休账号）加入Hi群中（不支持讨论组）
 
  -  执行选定值班人脚本
 值班人列表文件paddlece.conf
@@ -31,7 +31,9 @@ Chen Xi
 cd /home/work/luotao/ # crontab任务的home目录不固定，需要cd到该目录。
 duty_name=`python paddlece.py`
 MSG='Hi, PaddleCE 今日值班：'${duty_name}' \n 值班时间：10:00-17:00 \n\n '
-curl -X POST http://qyin.im.baidu.com/msgt/api/sendMsgToGroup?access_token=cd5db6ea6bee8cd6bb21d4d79ba50022 -d '{"msg_type":"text", "access_token":"cd5db6ea6bee8cd6bb21d4d79ba50022", "to":1616610, "content": "'"$MSG"'"}'  -H "Content-Type: application/json"
+curl -X POST http://qyin.im.baidu.com/msgt/api/sendMsgToGroup?access_token=cd5db6ea6bee8cd6bb21d4d79ba50022 -d  
+ '{"msg_type":"text", "access_token":"cd5db6ea6bee8cd6bb21d4d79ba50022", "to":1616610, "content": "'"$MSG"'"}'  
+  -H "Content-Type: application/json"
 ```
 
  - 设置crontab任务
