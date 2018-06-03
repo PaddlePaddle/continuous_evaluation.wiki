@@ -28,7 +28,8 @@ Chen Xi
 
  -  执行curl向Hi群发送消息
 ```sh
-cd /home/work/luotao/ # crontab任务的home目录不固定，需要cd到该目录。
+# crontab任务的home目录不固定，需要cd到该目录。
+cd /home/work/luotao/ 
 duty_name=`python paddlece.py`
 MSG='Hi, PaddleCE 今日值班：'${duty_name}' \n 值班时间：10:00-17:00 \n\n '
 curl -X POST http://qyin.im.baidu.com/msgt/api/sendMsgToGroup?access_token=cd5db6ea6bee8cd6bb21d4d79ba50022 -d  
@@ -38,6 +39,8 @@ curl -X POST http://qyin.im.baidu.com/msgt/api/sendMsgToGroup?access_token=cd5db
 
  - 设置crontab任务
  30 9 * * * sh -x /home/work/luotao/duty_ce.sh
+
+后续可以考虑一休接收消息，和一休互动的部分。比如查询当前CE job状态等。
 
 ### refers
 http://wiki.baidu.com/pages/viewpage.action?pageId=486634224
