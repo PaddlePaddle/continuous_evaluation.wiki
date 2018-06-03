@@ -34,7 +34,7 @@ duty_name=`python paddlece.py`
 MSG='Hi, PaddleCE 今日值班：'${duty_name}' \n 值班时间：10:00-17:00 \n\n '
 ACCOUNT='xxxx' # hi群账号
 curl -X POST http://qyin.im.baidu.com/msgt/api/sendMsgToGroup?access_token=cd5db6ea6bee8cd6bb21d4d79ba50022 -d  
- '{"msg_type":"text", "access_token":"cd5db6ea6bee8cd6bb21d4d79ba50022", "to":ACCOUNT, "content": "'"$MSG"'"}'  
+ '{"msg_type":"text", "access_token":"cd5db6ea6bee8cd6bb21d4d79ba50022", "to": $ACCOUNT, "content": "'"$MSG"'"}'  
   -H "Content-Type: application/json"
 ```
 
