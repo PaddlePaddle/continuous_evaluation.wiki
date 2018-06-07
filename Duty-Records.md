@@ -8,6 +8,7 @@
 ### 20180607值班日志
 - 问题1：
    - resnet50 单卡段错误
+   commit id  106ee9d1cc8f71a2e961d69cc4c3277a5460a2d4
 ```sh
    
 [13:37:35]	-----------  Configuration Arguments -----------
