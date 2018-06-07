@@ -8,8 +8,9 @@
 ### 20180607值班日志
 - 问题1：
    - resnet50 单卡段错误
+```sh
    
-   13:37:35]	-----------  Configuration Arguments -----------
+[13:37:35]	-----------  Configuration Arguments -----------
 [13:37:35]	batch_size: 64
 [13:37:35]	data_format: NCHW
 [13:37:35]	data_set: flowers
@@ -65,3 +66,4 @@
 [13:40:07]	36325
 [13:40:07]	grep: warning: GREP_OPTIONS is deprecated; please use an alias or script
 [13:40:07]	grep: warning: GREP_OPTIONS is deprecated; please use an alias or script 
+```
