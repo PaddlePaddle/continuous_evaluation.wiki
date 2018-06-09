@@ -34,14 +34,16 @@ Build Paddle :: Continuous Evaluation #XXX
  - 如果是其它问题，请联系CE同学处理。
 
 ### 值班日志
+ https://github.com/PaddlePaddle/continuous_evaluation/wiki/Duty-Records
+
  - 日期 (格式：YYYYMMDD)
  - 值班人
  - 出现 N 次 fail
-   - 第一次
+   - 问题1
+     - 问题描述: xxx
      - log url: xxx
-     - 原因: xxx
      - issue url(paddle框架代码问题)
-   - 第二次
+   - 问题2
      - ...
 
 
