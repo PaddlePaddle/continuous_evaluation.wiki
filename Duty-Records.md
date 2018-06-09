@@ -5,8 +5,11 @@
    - 可能为CE机器上跑了其他任务干扰了性能数据
 
 
-### 20180607值班日志
+### 20180607
+- 值班人 郭超容
+- 2 次 fail
 - 问题1：
+   - http://18.222.34.7:8080/viewLog.html?tab=buildLog&buildTypeId=Paddle_ContinuousEvaluation&buildId=659
    - resnet50 单卡段错误  
     commit id  106ee9d1cc8f71a2e961d69cc4c3277a5460a2d4
 ```sh
@@ -68,3 +71,13 @@
 [13:40:07]	grep: warning: GREP_OPTIONS is deprecated; please use an alias or script
 [13:40:07]	grep: warning: GREP_OPTIONS is deprecated; please use an alias or script 
 ```
+后面版本该错误未出现， 应该是ce当时环境问题
+
+- 问题2
+ - log url：http://18.222.34.7:8080/viewLog.html?buildId=700&tab=buildResultsDiv&buildTypeId=Paddle_ContinuousEvaluation
+ - issue：https://github.com/PaddlePaddle/Paddle/issues/11322
+ - 问题描述：transformer model hanges 
+
+
+  
+
