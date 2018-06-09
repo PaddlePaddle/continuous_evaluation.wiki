@@ -30,8 +30,20 @@ Build Paddle :: Continuous Evaluation #XXX
 
 ### 问题排查
 开发者收到通知后，排查是否和自己的代码有关。
- - 如果有关，记卡片（统一以"CE问题"xxx开头）。
+ - 如果有关，修复，并和值班人同步原因和进展）。
  - 如果是其它问题，请联系CE同学处理。
+
+### 值班日志
+ - 日期 (格式：YYYYMMDD)
+ - 值班人
+ - 出现 N 次 fail
+   - 第一次
+     - log url: xxx
+     - 原因: xxx
+     - issue url(paddle框架代码问题)
+   - 第二次
+     - ...
+
 
 ## 附录
 CE框架代码
