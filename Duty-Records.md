@@ -74,9 +74,9 @@
 后面版本该错误未出现， 应该是ce当时环境问题
 
 - 问题2
- - log url：http://18.222.34.7:8080/viewLog.html?buildId=700&tab=buildResultsDiv&buildTypeId=Paddle_ContinuousEvaluation
- - issue：https://github.com/PaddlePaddle/Paddle/issues/11322
- - 问题描述：transformer model hanges 
+  - log url：http://18.222.34.7:8080/viewLog.html?buildId=700&tab=buildResultsDiv&buildTypeId=Paddle_ContinuousEvaluation
+  - issue：https://github.com/PaddlePaddle/Paddle/issues/11322
+  - 问题描述：transformer model hanges 
 
 
   
