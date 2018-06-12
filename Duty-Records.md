@@ -97,5 +97,9 @@
    - http://18.222.34.7:8080/viewLog.html?tab=buildLog&buildTypeId=Paddle_ContinuousEvaluation&buildId=727
    - 修复：https://github.com/PaddlePaddle/paddle-ce-latest-kpis/pull/36/files
    
-   
+### 20180612
+- 值班人：党青青
+- 问题1：
+    - http://18.222.34.7:8080/viewLog.html?buildId=730&buildTypeId=Paddle_ContinuousEvaluation&tab=buildResultsDiv
+    - 已修复: https://github.com/PaddlePaddle/paddle-ce-latest-kpis/pull/36
 
