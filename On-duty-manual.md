@@ -36,7 +36,7 @@ Build Paddle :: Continuous Evaluation #XXX
 ### 值班日志
  https://github.com/PaddlePaddle/continuous_evaluation/wiki/Duty-Records
 
- - 日期 (格式：YYYYMMDD)
+ - 日期 (格式：YYYYMMDD, h3标题)
  - 值班人
  - 出现 N 次 fail
    - 问题1
