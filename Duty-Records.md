@@ -76,12 +76,24 @@
 - 问题2
   - log url：http://18.222.34.7:8080/viewLog.html?buildId=700&tab=buildResultsDiv&buildTypeId=Paddle_ContinuousEvaluation
   - issue：https://github.com/PaddlePaddle/Paddle/issues/11322
-  - 问题描述：transformer model hanges 
+  - 问题描述：transformer model hanges
+ 
+### 20180608
+- 值班人： 卫科
+- 无
 
+### 20180609
+- 值班人： 董志宏
+- 无
+
+### 20180610
+- 值班人：严春伟
+- 问题1： transformer hang问题修复
+  - https://github.com/PaddlePaddle/Paddle/issues/11322
 
 ### 20180611  
 - 值班人:武毅
-- 1次fail
+- 问题1
    - http://18.222.34.7:8080/viewLog.html?tab=buildLog&buildTypeId=Paddle_ContinuousEvaluation&buildId=727
    - 修复：https://github.com/PaddlePaddle/paddle-ce-latest-kpis/pull/36/files
    - vgg多机模型有问题
