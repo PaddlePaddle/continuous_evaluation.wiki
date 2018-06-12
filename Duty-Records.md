@@ -93,9 +93,9 @@
 
 ### 20180611  
 - 值班人:武毅
-- 问题1
+- 问题1： vgg多机模型有问题
    - http://18.222.34.7:8080/viewLog.html?tab=buildLog&buildTypeId=Paddle_ContinuousEvaluation&buildId=727
    - 修复：https://github.com/PaddlePaddle/paddle-ce-latest-kpis/pull/36/files
-   - vgg多机模型有问题
+   
    
 
