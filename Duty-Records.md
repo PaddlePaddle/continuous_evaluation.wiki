@@ -103,3 +103,10 @@
     - http://18.222.34.7:8080/viewLog.html?buildId=730&buildTypeId=Paddle_ContinuousEvaluation&tab=buildResultsDiv
     - 已修复: https://github.com/PaddlePaddle/paddle-ce-latest-kpis/pull/36
 
+
+### 20180613
+- 值班人：刘毅冰
+- 问题1： lstm内存kpi超阈值
+  - https://github.com/PaddlePaddle/paddle-ce-latest-kpis/issues/41
+- 问题2：mnist训练时长超出阈值
+  - https://github.com/PaddlePaddle/paddle-ce-latest-kpis/issues/42
