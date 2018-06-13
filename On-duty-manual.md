@@ -42,7 +42,10 @@ Build Paddle :: Continuous Evaluation #XXX
    - 问题1
      - 问题描述: xxx
      - log url: xxx
-     - issue url(paddle框架代码问题)
+     - issue url
+          - paddle框架代码问题（记录在）： https://github.com/PaddlePaddle/Paddle 
+          - CE 模型问题：https://github.com/PaddlePaddle/paddle-ce-latest-kpis 
+          - CE 框架问题：https://github.com/PaddlePaddle/continuous_evaluation
    - 问题2
      - ...
 
