@@ -108,5 +108,7 @@
 - 值班人：刘毅冰
 - 问题1： lstm内存kpi超阈值
   - https://github.com/PaddlePaddle/paddle-ce-latest-kpis/issues/41
+  - http://18.222.34.7:8080/viewLog.html?buildId=742&buildTypeId=Paddle_ContinuousEvaluation
 - 问题2：mnist训练时长超出阈值
   - https://github.com/PaddlePaddle/paddle-ce-latest-kpis/issues/42
+  - http://18.222.34.7:8080/viewLog.html?buildId=748&buildTypeId=Paddle_ContinuousEvaluation&tab=buildChangesDiv
