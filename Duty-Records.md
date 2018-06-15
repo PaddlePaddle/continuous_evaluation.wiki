@@ -112,3 +112,13 @@
 - 问题2：mnist训练时长超出阈值
   - https://github.com/PaddlePaddle/paddle-ce-latest-kpis/issues/42
   - http://18.222.34.7:8080/viewLog.html?buildId=748&buildTypeId=Paddle_ContinuousEvaluation&tab=buildChangesDiv
+
+
+### 20180614
+- 值班人：巩伟宝
+- 问题：环境问题，找不到wheel包, 解决人：严春伟
+```
+12:00:59][Step 2/3] Requirement 'python/dist/*.whl' looks like a filename, but the file does not exist
+[12:00:59][Step 2/3] *.whl is not a valid wheel filename.
+[12:00:59][Step 2/3] You are using pip version 9.0.3, however version 10.0.1 is available.
+```
