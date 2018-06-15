@@ -122,3 +122,59 @@
 [12:00:59][Step 2/3] *.whl is not a valid wheel filename.
 [12:00:59][Step 2/3] You are using pip version 9.0.3, however version 10.0.1 is available.
 ```
+
+### 20180615
+- 值班人 郭晟
+- 7 次 fail
+- 问题1：
+  - http://18.222.34.7:8080/viewLog.html?buildId=785&buildTypeId=Paddle_ContinuousEvaluation
+  - 问题描述：环境问题，找不到wheel包 
+- 问题2
+  - http://18.222.34.7:8080/viewLog.html?buildId=786&buildTypeId=Paddle_ContinuousEvaluation
+  - 问题描述：环境问题，找不到wheel包
+- 问题3：
+  - http://18.222.34.7:8080/viewLog.html?buildId=787&buildTypeId=Paddle_ContinuousEvaluation
+  - 问题描述：
+    - language_model：[imikolov_20_avg_ppl_card4] failed；
+    - transformer：[train_pass_duration_kpi] failed；[test_avg_ppl_kpi_card4] failed
+  - commit id: f4dce5674dc639150e2a498bdcb30c2eefa4da24 
+    - https://github.com/PaddlePaddle/Paddle/pull/11437
+    - 新增Python wrapper应该不会影响CE评估结果，应该属于波动
+- 问题4：
+  - http://18.222.34.7:8080/viewLog.html?buildId=788&buildTypeId=Paddle_ContinuousEvaluation
+  - 问题描述：
+    - image_classification：[train_acc_top5_kpi] failed；
+    - language_model：[imikolov_20_avg_ppl] failed；[imikolov_20_avg_ppl_card4] failed；[imikolov_20_pass_duration_card4] failed
+    - transformer：[train_pass_duration_kpi] failed；[test_avg_ppl_kpi_card4] failed
+  - commit id: 745ea4dcf0a63cda83f1e908c69ec9b22cf82995 
+    - https://github.com/PaddlePaddle/Paddle/pull/11354
+    - 文档完善工作应该不会影响CE评估结果，应该属于波动
+- 问题5：
+  - http://18.222.34.7:8080/viewLog.html?buildId=794&buildTypeId=Paddle_ContinuousEvaluation
+  - 问题描述：
+    - image_classification：[train_acc_top5_kpi] failed；
+    - language_model：[imikolov_20_avg_ppl] failed；[imikolov_20_avg_ppl_card4] failed；[imikolov_20_pass_duration_card4] failed
+    - transformer：[train_pass_duration_kpi] failed；[test_avg_ppl_kpi_card4] failed
+  - commit id: 916e863f85df467280857f89d27bad4aeaa25d92，5fd142c3fd5cd673802593befd0f27a2257134f4等
+    - https://github.com/PaddlePaddle/Paddle/pull/11504，https://github.com/PaddlePaddle/Paddle/pull/11487等
+    - 文档完善和tensorrt inference工作应该不会影响CE评估结果，应该属于波动
+- 问题6：
+  - http://18.222.34.7:8080/viewLog.html?buildId=797&buildTypeId=Paddle_ContinuousEvaluation
+  - 问题描述：Evaluate [0ddc5d86319f33e560afe274ce17f038cdfe498a] successed!但有其他环境问题
+```sh
+[12:37:50]Evaluate [0ddc5d86319f33e560afe274ce17f038cdfe498a] successed!
+[12:37:50]updating baseline
+[12:37:50]current kpi imikolov_20_pass_duration_card4_factor.txt better than history by 0.465918, update baseline
+[12:37:51]current kpi train_pass_duration_kpi_card4_factor.txt better than history by 0.665026, update baseline
+[12:37:51]update github baseline
+[12:37:51]To git@github.com:PaddlePaddle/paddle-ce-latest-kpis.git
+[12:37:51] ! [rejected]        master -> master (fetch first)
+[12:37:51]error: failed to push some refs to 'git@github.com:PaddlePaddle/paddle-ce-latest-kpis.git'
+```
+- 问题7：
+  - http://18.222.34.7:8080/viewLog.html?buildId=807&buildTypeId=Paddle_ContinuousEvaluation
+  - 问题描述：
+    - lstm：[imdb_32_gpu_memory] failed；
+  - commit id: 3a4b6cdaa00de1d6f204a032b6ccf6f329d6a05c
+    - https://github.com/PaddlePaddle/Paddle/pull/11488
+    - 文档完善工作应该不会影响CE评估结果，应该属于波动
