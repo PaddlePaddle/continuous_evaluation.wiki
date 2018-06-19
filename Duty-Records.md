@@ -173,6 +173,8 @@
 [12:37:51] ! [rejected]        master -> master (fetch first)
 [12:37:51]error: failed to push some refs to 'git@github.com:PaddlePaddle/paddle-ce-latest-kpis.git'
 ```
+ - 多个tasks 都更新基数据，可能会出现上述问题，修复方法：https://github.com/PaddlePaddle/continuous_evaluation/pull/73/files
+
 - 问题7：
   - http://18.222.34.7:8080/viewLog.html?buildId=807&buildTypeId=Paddle_ContinuousEvaluation
   - 问题描述：
