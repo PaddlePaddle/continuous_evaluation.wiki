@@ -128,10 +128,10 @@
 - 7 次 fail
 - 问题1：
   - http://18.222.34.7:8080/viewLog.html?buildId=785&buildTypeId=Paddle_ContinuousEvaluation
-  - 问题描述：环境问题，找不到wheel包 
+  - 问题描述：CE paddle编译对anakin支持有问题，导致编译失败。 
 - 问题2
   - http://18.222.34.7:8080/viewLog.html?buildId=786&buildTypeId=Paddle_ContinuousEvaluation
-  - 问题描述：环境问题，找不到wheel包
+  - 问题描述：CE paddle编译对anakin支持有问题，导致编译失败。
 - 问题3：
   - http://18.222.34.7:8080/viewLog.html?buildId=787&buildTypeId=Paddle_ContinuousEvaluation
   - 问题描述：
