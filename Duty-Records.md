@@ -131,7 +131,7 @@
   - 问题描述：CE paddle编译对anakin支持有问题，导致编译失败。 
 - 问题2
   - http://18.222.34.7:8080/viewLog.html?buildId=786&buildTypeId=Paddle_ContinuousEvaluation
-  - 问题描述：CE paddle编译对anakin支持有问题，导致编译失败。
+  - 问题描述：CE paddle编译对anakin支持有问题，导致编译失败。已经修复
 - 问题3：
   - http://18.222.34.7:8080/viewLog.html?buildId=787&buildTypeId=Paddle_ContinuousEvaluation
   - 问题描述：
