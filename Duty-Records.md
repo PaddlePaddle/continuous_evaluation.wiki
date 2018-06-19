@@ -13,7 +13,6 @@
    - resnet50 单卡段错误  
     commit id  106ee9d1cc8f71a2e961d69cc4c3277a5460a2d4
 ```sh
-   
 [13:37:35]	-----------  Configuration Arguments -----------
 [13:37:35]	batch_size: 64
 [13:37:35]	data_format: NCHW
@@ -39,7 +38,6 @@
 [13:39:17]	
 [13:40:06]	Pass:2, Loss:3.371016, Train Accuray:0.205469, Test Accuray:0.134314, Handle Images Duration: 41.409965
 [13:40:06]	
-[13:40:06]	
 [13:40:06]	Total examples: 15040, total time: 121.69756
 [13:40:06]	123.58506 examples/sec, 0.51786 sec/batch 
 [13:40:06]	
@@ -64,12 +62,6 @@
 [13:40:07]	    @     0x7f134c82641d clone
 [13:40:07]	    @                0x0 (unknown)
 [13:40:07]	./run.xsh: line 13: 36315 Segmentation fault      (core dumped) FLAGS_benchmark=true FLAGS_fraction_of_gpu_memory_to_use=0.0 python model.py --device=GPU --batch_size=64 --data_set=flowers --model=resnet_imagenet --pass_num=3 --gpu_id=$cudaid
-[13:40:07]	36312
-[13:40:07]	36313
-[13:40:07]	36324
-[13:40:07]	36325
-[13:40:07]	grep: warning: GREP_OPTIONS is deprecated; please use an alias or script
-[13:40:07]	grep: warning: GREP_OPTIONS is deprecated; please use an alias or script 
 ```
 后面版本该错误未出现， 应该是ce当时环境问题
 
