@@ -182,3 +182,17 @@
   - commit id: 3a4b6cdaa00de1d6f204a032b6ccf6f329d6a05c
     - https://github.com/PaddlePaddle/Paddle/pull/11488
     - 文档完善工作应该不会影响CE评估结果，应该属于波动
+
+### 20180619
+- 值班人 王豪爽
+- 2 次 fail
+- 问题1：
+  - http://18.222.34.7:8080/viewLog.html?buildId=828&buildTypeId=Paddle_ContinuousEvaluation
+  - 问题描述：image_classification任务随机失败。
+  - commit id: 69827f305b45214b99795166babac47fe057dca8
+    - 该commit修改concat op, 并不应该影响image_classification任务，后判断为随机失败，后续待跟进。
+- 问题2：
+  - http://18.222.34.7:8080/viewLog.html?buildId=830&buildTypeId=Paddle_ContinuousEvaluation
+  - 问题描述：mnist任务失败
+  - commit id: e8f5757d6692642c22bd8b9081e1021cdd76ecb6
+    - 需要 @闵启阳 确认
