@@ -159,7 +159,7 @@
   - commit id: 916e863f85df467280857f89d27bad4aeaa25d92，5fd142c3fd5cd673802593befd0f27a2257134f4等
     - https://github.com/PaddlePaddle/Paddle/pull/11504，https://github.com/PaddlePaddle/Paddle/pull/11487等
     - 文档完善和tensorrt inference工作应该不会影响CE评估结果，应该属于波动
-- transformer 和language module 加入多卡场景，每卡batch size大小设置不对。导致数据不符合预期。已经修复   
+  - transformer 和language module 加入多卡场景，每卡batch size大小设置不对。导致数据不符合预期。已经修复   
 - 问题6：
   - http://18.222.34.7:8080/viewLog.html?buildId=797&buildTypeId=Paddle_ContinuousEvaluation
   - 问题描述：Evaluate [0ddc5d86319f33e560afe274ce17f038cdfe498a] successed!但有其他环境问题
