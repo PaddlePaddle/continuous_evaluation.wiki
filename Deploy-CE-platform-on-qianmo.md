@@ -5,8 +5,6 @@
 https://github.com/PaddlePaddle/Paddle/wiki/PaddlePaddle-CI-on-TeamCity#setup-teamcity-agents  
 
 
-效果：
-
 
 启动后， 在机器的work目录下会生成一个16位的hashcode目录（该目录是agent的工作目录）。  
 如：/home/teamcity/work/c2d32ca74e31c299， 在该目录下执行启动teamcity agent tasks的docker
@@ -65,5 +63,5 @@ http://18.222.34.7:8080/viewLog.html?tab=buildLog&buildTypeId=PaddleCeLatestKpis
 
 
 ## 备份和容错
-teamcity aegnts 和 teamcity db 镜像每天零点向qianmo镜像仓库push
-mongodb 数据备份
+teamcity aegnts 和 teamcity db 镜像每天零点向qianmo镜像仓库push 
+mongodb 数据每日备份
