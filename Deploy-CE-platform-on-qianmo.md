@@ -38,6 +38,7 @@ http://wiki.baidu.com/pages/viewpage.action?pageId=501925174
 
 ### teamcity db
 
+
 ### teamcity web
 ```sh
 nvidia-docker run -it --name=teamcity-db --net=host \
@@ -61,7 +62,7 @@ pip3 install flask==1.0 flask-cache pymongo
 效果
 http://18.222.34.7:8080/viewLog.html?tab=buildLog&buildTypeId=PaddleCeLatestKpis_do_Build&buildId=911
 
-踩过的坑
+
 
 ## 备份和容错
 teamcity aegnts 和 teamcity db 镜像每天零点向qianmo镜像仓库push
