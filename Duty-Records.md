@@ -188,3 +188,9 @@
   - 问题描述：mnist任务失败
   - commit id: e8f5757d6692642c22bd8b9081e1021cdd76ecb6
     - 需要 @闵启阳 确认
+
+### 20180620/20180621
+- 值班人 于洋
+- 问题:
+  - NER模型 不应该用Evaluator这个废弃的API
+  - 临时的修复 https://github.com/PaddlePaddle/paddle-ce-latest-kpis/pull/57
