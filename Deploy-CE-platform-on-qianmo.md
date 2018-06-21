@@ -36,6 +36,7 @@ pip3 install xonsh numpy pymongo
 不同环境的具体依赖  
 http://wiki.baidu.com/pages/viewpage.action?pageId=501925174
 
+### teamcity db
 
 ### teamcity web
 ```sh
@@ -44,8 +45,13 @@ nvidia-docker run -it --name=teamcity-db --net=host \
 -v /var/run/docker.sock:/var/run/docker.sock \
 paddle_ce:latest /bin/bash
 ```
+启动teamcity web（默认80端口）
+```sh
+nohup python3 main.py &
+```
+在浏览器中输入host地址，可以访问
 
-### teamcity db
+
 
 效果
 http://18.222.34.7:8080/viewLog.html?tab=buildLog&buildTypeId=PaddleCeLatestKpis_do_Build&buildId=911
