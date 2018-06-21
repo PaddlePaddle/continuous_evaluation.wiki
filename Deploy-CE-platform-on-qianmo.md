@@ -1,5 +1,25 @@
 ## CE厂内机器搭建
 
+### teamcity server
+```sh
+docker run -it --name teamcity-server-instance  \
+    -v $(pwd)/teamcity_runtime/data:/data/teamcity_server/datadir \
+    -v $(pwd)/teamcity_runtime/logs:/opt/teamcity/logs  \
+    -p 8111:8111 \
+    -d \
+    jetbrains/teamcity-server
+```
+安装postpgres 保存teamcity server数据
+```sh
+docker run -d --name postgres-db \
+-p 5432:5432 \
+-e POSTGRES_PASSWORD=XXXXX \
+postgres \
+-c "synchronous_commit=off" -c 'shared_buffers=512MB' -c 'max_wal_size=1500MB' -c 'checkpoint_completion_target=0.9'
+```
+
+
+
 ### teamcity agent
 按照下面wiki中的步骤配置、启动teamcity agent  
 https://github.com/PaddlePaddle/Paddle/wiki/PaddlePaddle-CI-on-TeamCity#setup-teamcity-agents  
@@ -63,15 +83,6 @@ pip3 install flask==1.0 flask-cache pymongo
 在浏览器中输入host地址，可以访问CE web
 http://10.255.100.55/
 
-### teamcity server
-```sh
-docker run -it --name teamcity-server-instance  \
-    -v $(pwd)/teamcity_runtime/data:/data/teamcity_server/datadir \
-    -v $(pwd)/teamcity_runtime/logs:/opt/teamcity/logs  \
-    -p 8080:8080 \
-    -d \
-    jetbrains/teamcity-server
-```
 
 
 ## 备份和容错
