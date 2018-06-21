@@ -1,4 +1,4 @@
-
+## CE厂内机器搭建
 
 ### teamcity agent
 按照下面wiki中的步骤配置、启动teamcity agent  
@@ -49,6 +49,11 @@ paddle_ce:latest /bin/bash
 ```sh
 nohup python3 main.py &
 ```
+安装的依赖包
+```sh
+apt install python3 python3-pip mongodb openjdk-8-jdk
+pip3 install flask==1.0 flask-cache pymongo
+```
 在浏览器中输入host地址，可以访问
 
 
@@ -57,3 +62,7 @@ nohup python3 main.py &
 http://18.222.34.7:8080/viewLog.html?tab=buildLog&buildTypeId=PaddleCeLatestKpis_do_Build&buildId=911
 
 踩过的坑
+
+## 备份和容错
+teamcity aegnts 和 teamcity db 镜像每天零点向qianmo镜像仓库push
+mongodb 数据备份
