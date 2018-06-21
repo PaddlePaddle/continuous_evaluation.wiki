@@ -37,14 +37,14 @@ docker exec -i teamcity-agent bash -c "source ~/.bashrc; ./main.xsh "
 
 
 
-### teamcity db
+### CE db
 源码安装mongodb，使用默认配置  
 启动db
 ```sh
 nohup mongod --dbpath mongo.db(db数据保存路径) &
 ```
 
-### teamcity web
+### CE web
 ```sh
 nvidia-docker run -it --name=teamcity-db --net=host \
 -v $(pwd):/workspace \
@@ -60,14 +60,18 @@ nohup python3 main.py &
 apt install python3 python3-pip mongodb openjdk-8-jdk
 pip3 install flask==1.0 flask-cache pymongo
 ```
-在浏览器中输入host地址，可以访问teamcity web
+在浏览器中输入host地址，可以访问CE web
 http://10.255.100.55/
 
-
-
-效果  
-http://18.222.34.7:8080/viewLog.html?tab=buildLog&buildTypeId=PaddleCeLatestKpis_do_Build&buildId=911
-
+### teamcity server
+```sh
+docker run -it --name teamcity-server-instance  \
+    -v $(pwd)/teamcity_runtime/data:/data/teamcity_server/datadir \
+    -v $(pwd)/teamcity_runtime/logs:/opt/teamcity/logs  \
+    -p 8080:8080 \
+    -d \
+    jetbrains/teamcity-server
+```
 
 
 ## 备份和容错
