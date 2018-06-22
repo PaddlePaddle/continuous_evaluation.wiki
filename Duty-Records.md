@@ -209,7 +209,7 @@
   - commit id: dbca7f166ddb62fbe3bd5dc50230f6347f0863ca
     - 问题1:
       - 描述：mnist任务失败
-      - 原因和解决方案：fail阈值设置过小，已经调大
+      - 原因是fail阈值设置过小，已经调大
       - pr: https://github.com/PaddlePaddle/paddle-ce-latest-kpis/pull/60
     - 问题2：
       - 描述：image_classification任务失败
