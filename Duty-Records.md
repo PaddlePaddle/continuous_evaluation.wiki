@@ -202,3 +202,16 @@
   潜在问题：
   - NER模型 不应该用Evaluator这个废弃的API
   - 临时的修复 https://github.com/PaddlePaddle/paddle-ce-latest-kpis/pull/57
+
+### 20180622
+  - 值班人 冯佳宜
+  - http://18.222.34.7:8080/viewLog.html?buildId=972&buildTypeId=Paddle_ContinuousEvaluation
+  - commit id: dbca7f166ddb62fbe3bd5dc50230f6347f0863ca
+    - 问题1:
+      - 描述：mnist任务失败
+      - 原因和解决方案：fail阈值设置过小，已经调大
+      - pr: https://github.com/PaddlePaddle/paddle-ce-latest-kpis/pull/60
+    - 问题2：
+      - 描述：image_classification任务失败
+      - 怀疑是shuffle带来的随机性，已经关闭shuffle继续观察
+      - pr: https://github.com/PaddlePaddle/paddle-ce-latest-kpis/pull/59
