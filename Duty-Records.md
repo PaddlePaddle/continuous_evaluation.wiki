@@ -213,5 +213,5 @@
       - pr: https://github.com/PaddlePaddle/paddle-ce-latest-kpis/pull/60
     - 问题2：
       - 描述：image_classification任务失败
-      - 怀疑是shuffle带来的随机性，已经关闭shuffle继续观察
+      - 怀疑是shuffle带来的随机性，已经关闭shuffle，仍在继续观察中
       - pr: https://github.com/PaddlePaddle/paddle-ce-latest-kpis/pull/59
