@@ -190,8 +190,15 @@
     - 需要 @闵启阳 确认
 
 ### 20180620
+ - 值班人  于洋
+ - 无
 ### 20180621
 - 值班人 于洋
 - 问题:
+  - 代码逻辑错误导致 模型异常
+  - https://github.com/PaddlePaddle/Paddle/issues/11615
+  - （问题所在代码行:233行） https://github.com/PaddlePaddle/Paddle/pull/11102/files#diff-2f61feb27730d0f42a351131c7077ec2
+  - 已经修复
+  潜在问题：
   - NER模型 不应该用Evaluator这个废弃的API
   - 临时的修复 https://github.com/PaddlePaddle/paddle-ce-latest-kpis/pull/57
