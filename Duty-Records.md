@@ -215,3 +215,13 @@
       - 描述：image_classification任务失败
       - 怀疑是shuffle带来的随机性，已经关闭shuffle，仍在继续观察中
       - pr: https://github.com/PaddlePaddle/paddle-ce-latest-kpis/pull/59
+
+### 20180625
+ - 值班人 乔龙飞
+ - 问题1： 编译失败
+      已修复：
+      - https://github.com/PaddlePaddle/Paddle/pull/11676
+      - https://github.com/PaddlePaddle/continuous_evaluation/pull/85
+ - 问题2： sequence 模型超过阈值
+      - https://github.com/PaddlePaddle/paddle-ce-latest-kpis/pull/64
+      - 待调整阈值
