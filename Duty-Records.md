@@ -225,3 +225,17 @@
  - 问题2： sequence 模型超过阈值
       - https://github.com/PaddlePaddle/paddle-ce-latest-kpis/pull/64
       - 待调整阈值
+
+### 20180626
+  - 值班人 汤伟
+    - 问题1:
+      - http://18.222.34.7:8080/viewLog.html?tab=buildChangesDiv&buildId=1123&buildTypeId=Paddle_ContinuousEvaluation
+      - commit id: b20fa022ed3f8b86f246081b61591d79c5f6fabe
+      - 描述：编译失败
+      - merge更新代码，导致变量名变更
+      - pr: https://github.com/PaddlePaddle/Paddle/pull/11717
+    - 问题2：
+      - 描述：image_classification模型 acc 指标固定不下来
+      - https://github.com/PaddlePaddle/paddle-ce-latest-kpis/issues/70
+      - CE中已关闭该指标，请青青老师调查并open该指标
+      - pr: https://github.com/PaddlePaddle/paddle-ce-latest-kpis/pull/69
