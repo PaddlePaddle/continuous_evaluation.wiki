@@ -239,3 +239,7 @@
       - https://github.com/PaddlePaddle/paddle-ce-latest-kpis/issues/70
       - CE中已关闭该指标，请青青老师调查并open该指标
       - pr: https://github.com/PaddlePaddle/paddle-ce-latest-kpis/pull/69
+
+### 20180627
+  - 值班人 李青晟
+    - 无
