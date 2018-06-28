@@ -243,3 +243,14 @@
 ### 20180627
   - 值班人 李青晟
     - 无
+
+### 20180628
+  - 值班人 严春伟
+    - [问题1](http://ce.paddlepaddle.org:8080/viewLog.html?buildId=1164&tab=buildResultsDiv&buildTypeId=Paddle_ContinuousEvaluation)
+      - analysis模块编译依赖失败，已经解决
+      - https://github.com/PaddlePaddle/Paddle/pull/11803
+    - 问题2, 正在查
+      - vgg16 模型稳定出现 `flowers_32_train_speed` 变差的问题
+      - 怀疑问题 PR出现的测试 
+        - http://ce.paddlepaddle.org:8080/viewLog.html?buildId=1164&tab=buildResultsDiv&buildTypeId=Paddle_ContinuousEvaluation
+        - http://18.222.34.7:8080/viewLog.html?buildId=1167&tab=buildResultsDiv&buildTypeId=Paddle_ContinuousEvaluation
