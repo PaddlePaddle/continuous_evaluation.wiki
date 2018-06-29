@@ -254,3 +254,10 @@
       - 怀疑问题 PR出现的测试 
         - http://ce.paddlepaddle.org:8080/viewLog.html?buildId=1164&tab=buildResultsDiv&buildTypeId=Paddle_ContinuousEvaluation
         - http://18.222.34.7:8080/viewLog.html?buildId=1167&tab=buildResultsDiv&buildTypeId=Paddle_ContinuousEvaluation
+      - 单独 commit debug 结果
+
+
+|commmit|status|
+|--|--|
+| [bc28cf613f9e](http://ce.paddlepaddle.org:8080/viewLog.html?buildId=1255&tab=buildResultsDiv&buildTypeId=Paddle_ContinuousEvaluationDebug) | RUNNING |
+|||
