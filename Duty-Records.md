@@ -26,6 +26,8 @@
 
 推测为 `19e877ffdb4f` commit 引入的问题
 
+对应 issue： https://github.com/PaddlePaddle/continuous_evaluation/issues/88
+
 ### 20180607
 - 值班人 郭超容
 - 2 次 fail
