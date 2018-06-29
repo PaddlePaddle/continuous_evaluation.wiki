@@ -16,6 +16,7 @@
         - http://18.222.34.7:8080/viewLog.html?buildId=1167&tab=buildResultsDiv&buildTypeId=Paddle_ContinuousEvaluation
       - 单独 commit debug 结果
 
+下面是相邻的几个 commit 单独 debug vgg16模型的结果，commit 按时间先后排序
 
 |commmit|status|
 |--|--|
@@ -23,6 +24,7 @@
 |[a2e43ae5ce69](http://ce.paddlepaddle.org:8080/viewLog.html?buildId=1273&buildTypeId=Paddle_ContinuousEvaluationDebug&tab=buildResultsDiv)|PASS|
 |[19e877ffdb4f](http://ce.paddlepaddle.org:8080/viewLog.html?buildId=1270&buildTypeId=Paddle_ContinuousEvaluationDebug&tab=buildResultsDiv)|FAIL|
 
+推测为 `19e877ffdb4f` commit 引入的问题
 
 ### 20180607
 - 值班人 郭超容
