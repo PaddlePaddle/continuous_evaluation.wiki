@@ -260,4 +260,5 @@
 |commmit|status|
 |--|--|
 | [bc28cf613f9e](http://ce.paddlepaddle.org:8080/viewLog.html?buildId=1255&tab=buildResultsDiv&buildTypeId=Paddle_ContinuousEvaluationDebug) | RUNNING |
-|||
+|a2e43ae5ce69||
+|19e877ffdb4f||
