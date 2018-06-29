@@ -21,7 +21,7 @@
 |--|--|
 | [bc28cf613f9e](http://ce.paddlepaddle.org:8080/viewLog.html?buildId=1264&tab=buildResultsDiv&buildTypeId=Paddle_ContinuousEvaluationDebug) | PASS |
 |a2e43ae5ce69||
-|19e877ffdb4f||
+|19e877ffdb4f|FAIL|
 
 
 ### 20180607
