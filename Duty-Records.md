@@ -4,6 +4,11 @@
      - image_classification 等
    - 可能为CE机器上跑了其他任务干扰了性能数据
 
+### 20180629
+  - 值班人 严春伟
+    - 继续 debug 昨天 vgg16的问题，暂时没有新的 kpi 影响
+    - 相关结论在 https://github.com/PaddlePaddle/continuous_evaluation/issues/88 中
+
 ### 20180628
   - 值班人 严春伟
     - [问题1](http://ce.paddlepaddle.org:8080/viewLog.html?buildId=1164&tab=buildResultsDiv&buildTypeId=Paddle_ContinuousEvaluation)
