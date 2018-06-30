@@ -24,8 +24,6 @@
 |[a2e43ae5ce69](http://ce.paddlepaddle.org:8080/viewLog.html?buildId=1273&buildTypeId=Paddle_ContinuousEvaluationDebug&tab=buildResultsDiv)|PASS|
 |[19e877ffdb4f](http://ce.paddlepaddle.org:8080/viewLog.html?buildId=1270&buildTypeId=Paddle_ContinuousEvaluationDebug&tab=buildResultsDiv)|FAIL|
 
-推测为 `19e877ffdb4f` commit 引入的问题
-
 对应 issue： https://github.com/PaddlePaddle/continuous_evaluation/issues/88
 
 ### 20180607
