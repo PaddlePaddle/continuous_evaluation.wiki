@@ -1,8 +1,6 @@
 # 故障排查
-- [74ca73b80d29870a2931d853cc26c6465102808d](http://ce.paddlepaddle.org/commit/details?commit=74ca73b80d29870a2931d853cc26c6465102808d)
-   - 失败task
-     - image_classification 等
-   - 可能为CE机器上跑了其他任务干扰了性能数据
+
+**最新的日志请记录在上面**
 
 ### 20180629
   - 值班人 严春伟
@@ -270,3 +268,7 @@
   - 值班人 李青晟
     - 无
 
+- [74ca73b80d29870a2931d853cc26c6465102808d](http://ce.paddlepaddle.org/commit/details?commit=74ca73b80d29870a2931d853cc26c6465102808d)
+   - 失败task
+     - image_classification 等
+   - 可能为CE机器上跑了其他任务干扰了性能数据
