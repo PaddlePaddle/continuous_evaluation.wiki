@@ -15,5 +15,5 @@
 **最新的日志请记录在上面**
 
 ## 日志
-- [2018-07](./duty-notes/2018-07)
-- [2018-06](./duty-notes/2018-06)
+- [2018-07](https://github.com/PaddlePaddle/continuous_evaluation/wiki/2018-07)
+- [2018-06](https://github.com/PaddlePaddle/continuous_evaluation/wiki/2018-06)
