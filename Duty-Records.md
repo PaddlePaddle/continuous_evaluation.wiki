@@ -6,6 +6,7 @@
   - 值班人 严春伟
     - 继续 debug 昨天 vgg16的问题，暂时没有新的 kpi 影响
     - 相关结论在 https://github.com/PaddlePaddle/continuous_evaluation/issues/88 中
+    - 问题 PR 已经 Revert，后续 CE 正常 pass。
 
 ### 20180628
   - 值班人 严春伟
