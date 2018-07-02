@@ -6,7 +6,8 @@
 
 ### 跟进方式
  - 值班人需要跟进当天 CE 错误，确定出现问题的 PR
- -  在[CE repo](https://github.com/PaddlePaddle/continuous_evaluation) 提交 issue，如果有需要交接给 PR 作者 Revert
+ - 在[CE repo](https://github.com/PaddlePaddle/continuous_evaluation) 提交 issue，如果有需要交接给 PR 作者修复
+ -  值班人需跟进 issue 优先解决（否则阻断后续更多 PR 的验证），如问题短时间难以修复，可以先 Revert 相应 PR
 
 ### 格式
 请参考
