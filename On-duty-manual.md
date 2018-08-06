@@ -35,9 +35,10 @@ Build Paddle :: Continuous Evaluation #XXX
 
 ### 问题处理
   1. 如果定位到是某个pr的问题，联系作者同时revert pr，
-  2. 如果是某个模型导致的问题， 联系模型负责人同时disable 改模型（例子：https://github.com/PaddlePaddle/paddle-ce-latest-kpis 中 '__' 开头的模型），
+  2. 如果是某个模型导致的问题， 联系模型负责人同时disable 改模型（https://github.com/PaddlePaddle/paddle-ce-latest-kpis 中 '__' 开头的模型, 是disable的）  
 模型负责人：
 
+```sh
 1 .      mnist  郭超容
 2.       object_detection  一帆
 3.       image_classification 青青
@@ -49,7 +50,7 @@ Build Paddle :: Continuous Evaluation #XXX
 3.       transformer   郭晟
 4.       sequence_tagging_for_ner  毅冰
 5.       text_classification 毅冰
-
+```
 
 ### 值班日志
  https://github.com/PaddlePaddle/continuous_evaluation/wiki/Duty-Records
