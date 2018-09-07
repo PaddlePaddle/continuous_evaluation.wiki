@@ -66,3 +66,7 @@ model_file = 'model.py'
 
 python @(model_file) --batch_size 128 --pass_num 5 --device CPU
 ```
+
+### CE准入验证
+拉取最新的master分支代码，提交代码，
+在ce tasks pr中会触发准入job， 准入job会跑3遍该模型。计算3次的diff 是不是在设置的阈值范围内。
