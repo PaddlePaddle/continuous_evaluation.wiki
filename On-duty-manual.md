@@ -33,7 +33,7 @@ Build Paddle :: Continuous Evaluation #XXX
  - 如果有关，修复，并和值班人同步原因和进展）。
  - 如果是其它问题，请联系CE同学处理。
 
-### 问题处理
+### problem to solve
   1. 如果定位到是某个pr的问题，联系作者同时revert pr （reviews为: guochaorong和 pr作者）
   2. 如果是某个模型导致的问题， 联系模型负责人去disable 该模型（https://github.com/PaddlePaddle/paddle-ce-latest-kpis 中 '__' 开头的模型, 是disable的）  
 模型负责人：
