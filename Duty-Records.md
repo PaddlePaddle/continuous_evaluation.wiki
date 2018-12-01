@@ -24,6 +24,7 @@
 ```
 
 ## 日志
+- [2018-12](https://github.com/PaddlePaddle/continuous_evaluation/wiki/2018-12)
 - [2018-11](https://github.com/PaddlePaddle/continuous_evaluation/wiki/2018-11)
 - [2018-10](https://github.com/PaddlePaddle/continuous_evaluation/wiki/2018-10)
 - [2018-09](https://github.com/PaddlePaddle/continuous_evaluation/wiki/2018-09)
